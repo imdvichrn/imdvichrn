@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <td align="center" valign="middle" width="25%"><a href="https://www.instagram.com/imdvichrn"><img src="./assets/icons/instagram.png" width="34" height="34" alt="Instagram" /><br /><sub>Instagram</sub></a></td>
-    <td align="center" valign="middle" width="25%"><a href="https://x.com/devi_charan_2004"><img src="./assets/icons/x.png" width="34" height="34" alt="X" /><br /><sub>X</sub></a></td>
+    <td align="center" valign="middle" width="25%"><a href="https://x.com/imdvichrn"><img src="./assets/icons/x.png" width="34" height="34" alt="X" /><br /><sub>X</sub></a></td>
     <td align="center" valign="middle" width="25%"><a href="https://www.facebook.com/imdvichrn"><img src="./assets/icons/facebook.png" width="34" height="34" alt="Facebook" /><br /><sub>Facebook</sub></a></td>
     <td align="center" valign="middle" width="25%"><a href="https://wa.me/916303468707"><img src="./assets/icons/whatsapp.png" width="34" height="34" alt="WhatsApp" /><br /><sub>WhatsApp</sub></a></td>
   </tr>
